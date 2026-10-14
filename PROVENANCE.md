@@ -32,3 +32,9 @@ GitHub API licence field at inventory time: `AGPL-3.0`. This is a metadata obser
 ## Evidence and limitations
 
 Evidence: authenticated GitHub API metadata captured by the FMI provenance audit. Contribution, prior art, ownership, contributors, document licensing, relationships, releases, and publication status require human verification.
+
+## Evidence-led lineage position
+
+The README, `docs/ARCHITECTURE.md`, `docs/REDUCER_SPEC.md`, and reducer tests support an `IMPLEMENTED` local-first care-toy application. Its documented pattern is a small reducer-owned state system in which UI renders confirmed state and interactions resolve through reducer-confirmed outcomes. It is a domain-specific application of deterministic state management, not evidence that Chatty-Pet implements RD Engine or that it owns reducers, pet simulations, local storage, or Flutter application patterns.
+
+The public source/release record supports Android, Windows, and web wrappers; it does not establish external validation of gameplay, health, behavioural, or educational effects.
