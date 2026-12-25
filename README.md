@@ -1,5 +1,22 @@
 # Chatty-Pet
 
+## Chatty-Pet at a glance
+
+**Chatty-Pet is a little digital pet and terrarium where you can spend time caring for Chatty.** Place things in Chatty's space, see what catches their attention, and help them feel at home. The core experience works offline, including in aeroplane mode, after installation.
+
+With Chatty-Pet, you can:
+
+- **Care for Chatty** by helping them stay fed, rested, tidy, playful, and cheerful.
+- **Set the scene** with food, toys, cosy items, and other things for Chatty to discover.
+- **Spend time together** by guiding Chatty around, inspecting objects, and seeing how they react when items are used.
+- **Discover more items** as care and affection unlock additions to the shelf.
+- **Pick up where you left off** with your pet's progress saved on your device.
+- **Play at your own pace** without an account, ads, or in-app purchases.
+
+Together, these features give you a small space to look after a companion, see their world change through your care, and return whenever you like.
+
+**A little space. A little care. Your Chatty.**
+
 Chatty-Pet is a Flutter app for a small reducer-owned pet terrarium. The current build is a local-first care toy where Chatty can notice items, move around the stage, and react through reducer-confirmed outcomes.
 
 This repository is the public source release for Chatty-Pet. The same shared Flutter codebase covers the app logic and the supported platform wrappers in this repo, including Android, Windows, and web.
